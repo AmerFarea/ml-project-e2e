@@ -45,7 +45,7 @@ def to_tensor(X_train, X_test, y_train, y_test, reshape_n=1):
     return X_train, X_test, y_train, y_test
 
 
-def plt_losses(train_losses, test_losses):
+def plot_losses(train_losses, test_losses):
     plt.figure(figsize=(8, 5))
 
     plt.plot(range(len(train_losses)), train_losses, label="Train Loss")

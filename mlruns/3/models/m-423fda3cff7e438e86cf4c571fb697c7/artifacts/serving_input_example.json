@@ -1,0 +1,42 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "Pclass",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Fare",
+      "Embarked"
+    ],
+    "data": [
+      [
+        3,
+        "male",
+        null,
+        0,
+        0,
+        56.4958,
+        "S"
+      ],
+      [
+        2,
+        "male",
+        null,
+        0,
+        0,
+        0.0,
+        "S"
+      ],
+      [
+        1,
+        "male",
+        null,
+        0,
+        0,
+        221.7792,
+        "S"
+      ]
+    ]
+  }
+}
